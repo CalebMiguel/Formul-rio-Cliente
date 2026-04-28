@@ -102,8 +102,13 @@ do
 
 
 
+//Insira seu DDD do seu telefone (11,21,31...):
+Console.WriteLine("\nInsira o DDD do seu telefone (11,21,31...):");
+//...
+
+
 //Qual é o seu endereço?
-Console.WriteLine("\nQual é o seu endereço?");
+Console.WriteLine("\nAgora insira o seu endereço?");
 string? endereço = "";
 
 //...
@@ -111,3 +116,12 @@ endereço = Console.ReadLine();
 
 
 //Formulário:
+//Variáveis dos Dados: name, genero, idade, tamanho, peso, endereço
+Console.WriteLine("\nFormulário:");
+Console.WriteLine("\nTipos de Dados\t\t\tDados");
+Console.WriteLine($"Nome Completo:\t\t\t{name}");
+Console.WriteLine($"Gênero:       \t\t\t{genero}");
+Console.WriteLine($"Idade:        \t\t\t{idade} anos");
+Console.WriteLine($"Tamanho:      \t\t\t{tamanho} metros");
+Console.WriteLine($"Peso:         \t\t\t{peso} kg");
+Console.WriteLine($"Endereço:     \t\t\t{endereço}");

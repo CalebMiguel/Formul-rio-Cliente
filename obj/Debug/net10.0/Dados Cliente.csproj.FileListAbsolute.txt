@@ -12,3 +12,4 @@ C:\Users\caleb\OneDrive\Documentos\Projetos VSCode\Dados Cliente\obj\Debug\net10
 C:\Users\caleb\OneDrive\Documentos\Projetos VSCode\Dados Cliente\obj\Debug\net10.0\Dados Cliente.pdb
 C:\Users\caleb\OneDrive\Documentos\Projetos VSCode\Dados Cliente\obj\Debug\net10.0\Dados Cliente.genruntimeconfig.cache
 C:\Users\caleb\OneDrive\Documentos\Projetos VSCode\Dados Cliente\obj\Debug\net10.0\ref\Dados Cliente.dll
+C:\Users\caleb\OneDrive\Documentos\Projetos VSCode\Dados Cliente\obj\Debug\net10.0\Dados Cliente.sourcelink.json
